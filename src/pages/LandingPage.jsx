@@ -261,15 +261,6 @@ export default function LandingPage({ onNavigate }) {
           Diseñado y construido por <span className="footer-accent">Brandon Cruz</span> · React +
           FastAPI Headless CMS
         </p>
-        <button
-          type="button"
-          className="footer-admin-lock"
-          onClick={() => onNavigate('admin')}
-          title="Acceso privado al editor"
-          aria-label="Acceso privado al editor"
-        >
-          🔒
-        </button>
       </footer>
     </main>
   )
