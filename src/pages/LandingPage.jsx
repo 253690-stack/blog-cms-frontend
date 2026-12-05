@@ -111,37 +111,20 @@ export default function LandingPage({ onNavigate }) {
         <div className="hero-photo-wrapper">
           <div className="profile-frame">
             <div className="profile-card">
-              <div className="profile-avatar-box" aria-label="Espacio para fotografía de perfil">
-                <svg
-                  className="profile-avatar-svg"
-                  viewBox="0 0 160 160"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  role="img"
-                  aria-label="Retrato estilizado de Brandon Cruz"
-                >
-                  <circle cx="80" cy="56" r="28" stroke="#64ffda" strokeWidth="2.5" fill="#172a46" />
-                  <path
-                    d="M32 138C32 110.386 53.4903 88 80 88C106.51 88 128 110.386 128 138"
-                    stroke="#38bdf8"
-                    strokeWidth="2.5"
-                    strokeLinecap="round"
-                    fill="#172a46"
-                  />
-                  <text
-                    x="80"
-                    y="62"
-                    textAnchor="middle"
-                    fill="#e6f1ff"
-                    fontSize="16"
-                    fontWeight="700"
-                    fontFamily="Fira Code, monospace"
-                  >
-                    BC
-                  </text>
-                </svg>
+              <div className="profile-avatar-box" aria-label="Fotografía de perfil de Brandon Cruz">
+                <img
+                  src="/Perfil.jpeg"
+                  alt="Brandon Cruz"
+                  style={{
+                    width: '132px',
+                    height: '132px',
+                    borderRadius: '50%',
+                    objectFit: 'cover',
+                    border: '2.5px solid #64ffda',
+                  }}
+                />
                 <span className="profile-badge">Ingeniero en Sistemas</span>
-                <span className="profile-caption">Brandon Cruz · Foto de Perfil</span>
+                <span className="profile-caption">Brandon Cruz</span>
               </div>
             </div>
             <div className="profile-frame-offset" aria-hidden="true" />
